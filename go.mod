@@ -3,7 +3,7 @@ module github.com/tmc/go-iroh-tools
 go 1.26.0
 
 require (
-	github.com/tmc/go-iroh v0.5.1
+	github.com/tmc/go-iroh v0.5.2
 	lukechampine.com/blake3 v1.4.1
 )
 
